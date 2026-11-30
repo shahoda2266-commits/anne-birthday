@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Happy Birthday Anne</title>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Tajawal:wght@400;700&family=Great+Vibes&display=swap" rel="stylesheet">
+<style>
+:root{--bg1:#f8dccd;--bg2:#e6b3a0;--card:#fff7ee;--ink:#6a3532;--gold:#c99a4b;--rose:#c4666b;--rose2:#e39a96;--btn1:#dc8884;--btn2:#bd5b61;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg1:#f3d0c0;--bg2:#d9a692}}
+:root[data-theme="dark"]{--bg1:#f3d0c0;--bg2:#d9a692}
+html,body{height:100%;margin:0}
+body{background:radial-gradient(circle at 50% 12%,var(--bg1),var(--bg2));font-family:'Tajawal',Tahoma,sans-serif;display:flex;align-items:center;justify-content:center;overflow:hidden;color:var(--ink);position:relative}
+.glow{position:fixed;border-radius:50%;background:radial-gradient(circle,rgba(255,229,160,.9),rgba(255,229,160,0) 70%);animation:tw 4s ease-in-out infinite alternate;pointer-events:none}
+@keyframes tw{from{opacity:.3;transform:scale(.88)}to{opacity:.95;transform:scale(1.12)}}
+.card{position:relative;width:min(88vw,380px);min-height:470px;background:radial-gradient(circle at 20% 15%,#fffdf8,transparent 55%),radial-gradient(circle at 85% 90%,#f9e4d2,transparent 55%),var(--card);border-radius:8px;padding:56px 42px 58px;text-align:center;box-shadow:0 26px 55px rgba(120,60,50,.38),0 0 0 1px rgba(201,154,75,.25);display:flex;flex-direction:column;align-items:center;justify-content:center;z-index:2}
+.card:before{content:"";position:absolute;inset:9px;border:1.5px solid var(--gold);border-radius:5px;pointer-events:none}
+.card:after{content:"";position:absolute;inset:15px;border:1px dashed rgba(201,154,75,.55);border-radius:3px;pointer-events:none}
+.co{position:absolute;width:58px;height:58px}
+.co.a{top:17px;left:17px;transform:scaleX(-1)}.co.b{bottom:17px;left:17px;transform:scale(-1,-1)}.co.c{bottom:17px;right:17px;transform:scaleY(-1)}.co.d{top:17px;right:17px}
+.bow{position:absolute;top:-34px;right:-20px;width:128px;transform:rotate(-8deg);filter:drop-shadow(0 5px 6px rgba(120,60,50,.35));z-index:4}
+.rib{position:absolute;top:40px;right:34px;width:15px;height:52%;background:linear-gradient(90deg,#c4666b,#e8a29d 45%,#c4666b);clip-path:polygon(0 0,100% 0,100% 100%,50% 94%,0 100%);box-shadow:2px 0 6px rgba(0,0,0,.2);z-index:3;opacity:.95}
+.step{display:none;flex-direction:column;align-items:center;gap:18px;position:relative;z-index:2}
+.step.on{display:flex}
+.step>*{animation:in .9s ease both}
+.step>*:nth-child(2){animation-delay:.2s}.step>*:nth-child(3){animation-delay:.4s}.step>*:nth-child(4){animation-delay:.6s}.step>*:nth-child(5){animation-delay:.8s}.step>*:nth-child(6){animation-delay:1s}
+@keyframes in{from{opacity:0;transform:translateY(14px);filter:blur(4px)}to{opacity:1;transform:none;filter:none}}
+h1,h2,p{font-family:'Amiri',Georgia,serif;margin:0;line-height:1.75}
+.script{font-family:'Great Vibes',cursive;color:var(--rose);font-size:2.6rem;line-height:1.1;direction:ltr}
+h1{font-size:1.7rem;color:var(--ink)}
+p.big{font-size:1.8rem;font-weight:700}
+.sub{font-size:1.12rem;opacity:.9}
+.orn{width:160px;height:24px}
+.seal{width:84px;height:84px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#e8a29d,#bd5b61);display:flex;align-items:center;justify-content:center;font-size:2.4rem;box-shadow:0 6px 14px rgba(160,70,70,.4),inset 0 0 0 3px rgba(255,255,255,.35);animation:in .9s ease both,pulse 2.4s ease-in-out 1s infinite}
+@keyframes pulse{50%{transform:scale(1.07)}}
+.voucher{border:2px dashed var(--gold);border-radius:14px;padding:14px 18px;background:rgba(255,255,255,.55);display:flex;flex-direction:column;gap:2px;align-items:center}
+.gift{font-size:1.95rem;font-weight:700;background:linear-gradient(100deg,#bd5b61 30%,#e8b86a 50%,#bd5b61 70%);background-size:220% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:in .9s ease both,sh 3s linear 1s infinite}
+@keyframes sh{to{background-position:-220% 0}}
+.tooth{animation:in .9s ease both,float 3s ease-in-out infinite}
+@keyframes float{50%{transform:translateY(-6px)}}
+.sp{animation:tw 1.6s ease-in-out infinite alternate}
+button{font-family:'Tajawal',sans-serif;font-size:1.05rem;font-weight:700;border:0;border-radius:40px;padding:13px 36px;background:linear-gradient(135deg,var(--btn1),var(--btn2));color:#fff8f0;box-shadow:0 6px 16px rgba(191,93,99,.45),inset 0 1px 0 rgba(255,255,255,.4);cursor:pointer}
+button:active{transform:scale(.96)}
+.dots{position:absolute;bottom:26px;display:flex;gap:8px;z-index:2;color:var(--gold);font-size:12px}
+.dots i{font-style:normal;opacity:.3}.dots i.on{opacity:1;color:var(--rose)}
+.f{position:fixed;top:-30px;animation:fall linear forwards;z-index:5;pointer-events:none}
+@keyframes fall{to{transform:translateY(112vh) rotate(540deg)}}
+.fl{position:fixed;bottom:-30px;animation:up linear infinite;opacity:.55;z-index:1;pointer-events:none;color:var(--rose)}
+@keyframes up{to{transform:translateY(-115vh) translateX(20px)}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute"><defs>
+<symbol id="orn" viewBox="0 0 160 24"><g fill="none" stroke="#c99a4b" stroke-width="1.4"><path d="M4 13c22-11 42 9 64-2M92 11c22 11 42-9 64 2"/><path d="M30 9c4-5 8-4 9 0M130 9c-4-5-8-4-9 0"/></g><path d="M80 20c-9-7-10-14-5-16 3-1 5 1 5 4 0-3 2-5 5-4 5 2 4 9-5 16z" fill="#e39a96"/></symbol>
+<symbol id="cor" viewBox="0 0 58 58"><g fill="none" stroke="#c99a4b" stroke-width="1.5" stroke-linecap="round"><path d="M4 54C4 26 26 4 54 4"/><path d="M4 38c9-1 14-7 14-15M22 22c6 0 11-5 12-12"/></g><circle cx="9" cy="49" r="5" fill="#e39a96"/><circle cx="9" cy="49" r="2.4" fill="#c4666b"/><path d="M16 44c2-6 7-8 7-8s-1 6-7 8zM14 52c6-1 9-5 9-5s-5-1-9 5z" fill="#d9a56a"/></symbol>
+<symbol id="spk" viewBox="0 0 20 20"><path d="M10 0l2 8 8 2-8 2-2 8-2-8-8-2 8-2z" fill="#e8b86a"/></symbol>
+</defs></svg>
+
+<div class="glow" style="width:150px;height:150px;top:3%;left:5%"></div>
+<div class="glow" style="width:110px;height:110px;top:9%;right:7%;animation-delay:1.3s"></div>
+<div class="glow" style="width:170px;height:170px;bottom:4%;left:10%;animation-delay:.6s"></div>
+<div class="glow" style="width:100px;height:100px;bottom:11%;right:9%;animation-delay:2s"></div>
+
+<div class="card">
+  <svg class="co a"><use href="#cor"/></svg><svg class="co b"><use href="#cor"/></svg><svg class="co c"><use href="#cor"/></svg><svg class="co d"><use href="#cor"/></svg>
+  <div class="rib"></div>
+  <svg class="bow" viewBox="0 0 120 90" fill="none"><path d="M60 40C40 8 6 10 8 34c2 22 38 12 52 6z" fill="#e39a96"/><path d="M60 40C80 8 114 10 112 34c-2 22-38 12-52 6z" fill="#d98480"/><path d="M60 42C48 58 34 80 30 88l16-6 10-26z" fill="#c4666b"/><path d="M60 42c12 16 26 38 30 46l-16-6-10-26z" fill="#c4666b"/><path d="M20 30c10-10 24-8 36 8M100 30C90 20 76 22 64 38" stroke="#fbd5cf" stroke-width="2" opacity=".7"/><ellipse cx="60" cy="40" rx="10" ry="12" fill="#b9565c"/></svg>
+
+  <div class="step on">
+    <div class="seal">🎂</div>
+    <div class="script">Happy Birthday</div>
+    <div class="script" style="font-size:3.2rem;color:#a8444b">Anne</div>
+    <svg class="orn"><use href="#orn"/></svg>
+    <p class="sub">كل عام وإنتِ بخير يا Anne… في شي صغير جهزناه إلك</p>
+    <button>اضغطي هون ♡</button>
+  </div>
+  <div class="step"><svg class="orn"><use href="#orn"/></svg><p class="big">لأنكِ طول عمرك<br>السبب بضحكتنا…</p><svg class="orn"><use href="#orn"/></svg><button>التالي</button></div>
+  <div class="step"><svg class="orn"><use href="#orn"/></svg><p class="big">ولأننا بنحب نشوف<br>ضحكتك بكل يوم…</p><svg class="orn"><use href="#orn"/></svg><button>التالي</button></div>
+  <div class="step"><svg class="orn"><use href="#orn"/></svg><p class="big">قررنا ندلّلك<br>بشي نفسك فيه ♡</p><svg class="orn"><use href="#orn"/></svg><button>شو هو؟</button></div>
+  <div class="step">
+    <div class="script" style="font-size:1.9rem">A Gift for Your Beautiful Smile</div>
+    <div style="position:relative">
+      <svg class="sp" width="20" height="20" style="position:absolute;top:-4px;right:-26px"><use href="#spk"/></svg>
+      <svg class="sp" width="14" height="14" style="position:absolute;top:30px;left:-24px;animation-delay:.7s"><use href="#spk"/></svg>
+      <svg class="tooth" width="74" height="88" viewBox="0 0 60 72" fill="none" stroke="#c99a4b" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"><path d="M30 12c-6-6-20-5-20 11 0 12 5 16 6 28 1 9 5 11 7 3 2-8 3-13 7-13s5 5 7 13c2 8 6 6 7-3 1-12 6-16 6-28 0-16-14-17-20-11z"/></svg>
+    </div>
+    <p class="sub">لأجمل ضحكة بحياتنا…</p>
+    <div class="voucher"><span class="sub" style="font-size:.9rem;letter-spacing:2px">GIFT VOUCHER ✦</span><h2 class="gift">جلسة تبييض أسنان</h2></div>
+    <p class="sub">هدية حب من بناتك الثلاث ♡</p>
+    <svg class="orn"><use href="#orn"/></svg>
+    <p class="sub" style="font-size:1rem">كل عام وإنتِ بتضحكي وإحنا حواليكِ يا Anne ♡</p>
+  </div>
+  <div class="dots"><i class="on">♥</i><i>♥</i><i>♥</i><i>♥</i><i>♥</i></div>
+</div>
+<script>
+var steps=document.querySelectorAll('.step'),dots=document.querySelectorAll('.dots i'),n=0;
+function go(){steps[n].classList.remove('on');dots[n].classList.remove('on');n++;steps[n].classList.add('on');dots[n].classList.add('on');if(n===steps.length-1)party();}
+document.querySelectorAll('button').forEach(function(b){b.addEventListener('click',go)});
+var sym=['♥','❀','✿','✦','♡'],cols=['#d98480','#c99a4b','#e9b0a8','#c4666b','#f3d9a4'];
+function party(){for(var i=0;i<55;i++){var d=document.createElement('div');d.className='f';d.textContent=sym[i%5];d.style.left=Math.random()*100+'vw';d.style.color=cols[i%5];d.style.fontSize=(14+Math.random()*18)+'px';d.style.animationDuration=(3+Math.random()*3)+'s';d.style.animationDelay=Math.random()+'s';document.body.appendChild(d);setTimeout(function(x){x.remove()},8000,d);}}
+for(var j=0;j<12;j++){var h=document.createElement('div');h.className='fl';h.textContent=sym[j%5];h.style.left=(4+j*8)+'vw';h.style.fontSize=(12+Math.random()*14)+'px';h.style.animationDuration=(9+Math.random()*7)+'s';h.style.animationDelay=(-Math.random()*10)+'s';document.body.appendChild(h);}
+</script>
+</body>
+</html>
